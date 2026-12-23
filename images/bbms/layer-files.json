@@ -1,0 +1,58 @@
+{
+  "layers": [
+    {
+      "path": "layers/00-layer0.tar.tar.gz",
+      "digest": "sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200",
+      "size": 28253783,
+      "diff_id": "sha256:ec942b7e34ffedd8bc90eaa194d0b91defc1448e9ba4e797e025c7fcb0bbc7c2"
+    },
+    {
+      "path": "layers/01-layer1.tar.tar.gz",
+      "digest": "sha256:6236994eecbff9e5c186c842f5d584ee4d374f4ebefe24fab96e5345738fbdc2",
+      "size": 175309907,
+      "diff_id": "sha256:2a744c219e3fb43b7ded4c9efd1ce290948dfd6dcee1526505fa0c1b3f9fc11a"
+    },
+    {
+      "path": "layers/02-layer2.tar.tar.gz",
+      "digest": "sha256:04a45c6ae40f3b1e1f290517dce56ddfdce809a2e60254a1c3c5147974bb94ea",
+      "size": 3303,
+      "diff_id": "sha256:757cbb5d0c013bcd7cabfc01d84f1518763270ea10ea4355f6dd3b6b0501bfd2"
+    },
+    {
+      "path": "layers/03-layer3.tar.tar.gz",
+      "digest": "sha256:934affb96ba8f4b136354befc8b7d8d361ca0f4d10cdbb24b89f420ee0afd0a5",
+      "size": 92,
+      "diff_id": "sha256:b3705d946a3b897555569aa659ed5f2cbc32c56bfa0cf1c84436d1043dd9ba6c"
+    },
+    {
+      "path": "layers/app-bbms.tar.gz",
+      "digest": "sha256:7e448493e5ab92067e248dac7a69a0257f8e05093d951b23561fbd19606bc4e9",
+      "size": 45401785,
+      "diff_id": "sha256:441802b86eef6da27bc1e890b94ed611eed030df0dc40b4f79b3d527c6dfdcdf"
+    },
+    {
+      "path": "layers/05-layer5-migrations.tar.tar.gz",
+      "digest": "sha256:dbbfed877baaa7133cb2fe31030b0e8117fe79205d13f9ab4236e24db691aae2",
+      "size": 58454,
+      "diff_id": "sha256:e53d9efe6dc511c3ea44a5889fd072550a3c24fc9c1b89aaedecadbe50bb59c8"
+    },
+    {
+      "path": "layers/06-layer6.tar.tar.gz",
+      "digest": "sha256:f8f7b8d48bb0d71c10827b099c05b6cb80b9d96a91c2cfb620651773e438b548",
+      "size": 171,
+      "diff_id": "sha256:7e4abdc0bf347c65c306191e207364f2632284da716658eb5ebd9a83f01bb2f1"
+    },
+    {
+      "path": "layers/07-layer7.tar.tar.gz",
+      "digest": "sha256:7ea1690dddf8cf8019c57b8c92490eedd8453be5b295496e27fda4ea5969d5b4",
+      "size": 206,
+      "diff_id": "sha256:6798eafd283d514bff05665c9496abb6860d4e8dc9a03fa6bd28ca716baa3c72"
+    },
+    {
+      "path": "layers/08-rebrand.tar.gz",
+      "digest": "sha256:9e253289c6e6c3620b33914d0f4cbe5d749d7abf4a9b41ffec8d9272af9be4c7",
+      "size": 199,
+      "diff_id": "sha256:97b583f8ae30f7939f4c37c81fb2047b40eed401df9709bde95f2ac5b6619ba3"
+    }
+  ]
+}

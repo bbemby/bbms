@@ -1,0 +1,63 @@
+{
+  "created": "2026-12-23T07:53:24Z",
+  "config_digest": "sha256:9733f0e2c4813be644a823d721525a7974556abe44d913638e753a364879c0e8",
+  "manifest_digest": "sha256:6927e685e4daa276b89fa6655c2b6c7a6cfb6ced6b6de5cb3c50a9a920171745",
+  "layers": [
+    {
+      "digest": "sha256:4f533ded413922a274cb1da49863b31e97ccade8007d1238b7644a7534bc3200",
+      "size": 28253783
+    },
+    {
+      "digest": "sha256:6236994eecbff9e5c186c842f5d584ee4d374f4ebefe24fab96e5345738fbdc2",
+      "size": 175309907
+    },
+    {
+      "digest": "sha256:04a45c6ae40f3b1e1f290517dce56ddfdce809a2e60254a1c3c5147974bb94ea",
+      "size": 3303
+    },
+    {
+      "digest": "sha256:934affb96ba8f4b136354befc8b7d8d361ca0f4d10cdbb24b89f420ee0afd0a5",
+      "size": 92
+    },
+    {
+      "digest": "sha256:7e448493e5ab92067e248dac7a69a0257f8e05093d951b23561fbd19606bc4e9",
+      "size": 45401785
+    },
+    {
+      "digest": "sha256:dbbfed877baaa7133cb2fe31030b0e8117fe79205d13f9ab4236e24db691aae2",
+      "size": 58454
+    },
+    {
+      "digest": "sha256:f8f7b8d48bb0d71c10827b099c05b6cb80b9d96a91c2cfb620651773e438b548",
+      "size": 171
+    },
+    {
+      "digest": "sha256:7ea1690dddf8cf8019c57b8c92490eedd8453be5b295496e27fda4ea5969d5b4",
+      "size": 206
+    },
+    {
+      "digest": "sha256:9e253289c6e6c3620b33914d0f4cbe5d749d7abf4a9b41ffec8d9272af9be4c7",
+      "size": 199
+    }
+  ],
+  "binary_sha256": "f277e0a7ea3c63c74af51c9e047ad8e27777e17d699ada25eb6b86b0441ceff6",
+  "tags": [
+    "ghcr.io/bbemby/bbms:v1.10.0",
+    "ghcr.io/bbemby/bbms:latest"
+  ],
+  "env": [
+    "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+    "SERVER_NAME=bbms",
+    "DATA_DIR=/app/data"
+  ],
+  "archive": {
+    "name": "bbms-v1.10.0-amd64.tar.gz",
+    "size": 244834938,
+    "sha256": "79094035d00016d9d6a5f9c6c857886edba1f48eee5403f6728f2467650aeb7f"
+  },
+  "binary_gz": {
+    "name": "bbms.gz",
+    "size": 45401674,
+    "sha256": "cb55da16d3a1389fb982bb92a30276b04ea512ba9ffab3386d214a261685de1d"
+  }
+}

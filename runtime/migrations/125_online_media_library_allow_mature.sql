@@ -1,0 +1,2 @@
+ALTER TABLE online_media_libraries
+  ADD COLUMN IF NOT EXISTS allow_mature BOOLEAN NOT NULL DEFAULT FALSE;

@@ -1,0 +1,56 @@
+name: publish-image
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Reassemble offline image archive
+        run: python tools/assemble_image.py
+
+      - name: Verify archive checksum
+        run: sha256sum -c dist/bbms-v1.10.0-amd64.tar.gz.sha256
+
+      - name: Load image
+        run: |
+          docker load -i dist/bbms-v1.10.0-amd64.tar.gz
+          docker images | grep bbms
+
+      - name: Log in to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push image
+        run: |
+          set -e
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          TAGS="v1.10.0 latest"
+          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+            VTAG="${GITHUB_REF_NAME#v}"
+            docker tag "ghcr.io/${OWNER}/bbms:latest" "ghcr.io/${OWNER}/bbms:${GITHUB_REF_NAME}"
+            docker push "ghcr.io/${OWNER}/bbms:${GITHUB_REF_NAME}"
+          fi
+          for t in $TAGS; do
+            docker tag "bbms:latest" "ghcr.io/${OWNER}/bbms:${t}"
+            docker push "ghcr.io/${OWNER}/bbms:${t}"
+          done

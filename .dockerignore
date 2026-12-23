@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+.git/
+dist/bbms-v1.10.0-amd64.tar.gz
+media/

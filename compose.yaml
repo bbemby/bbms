@@ -1,0 +1,69 @@
+# BBMS 一键部署：bbms + PostgreSQL + Redis
+# 用法：cp .env.example .env 并修改密码/媒体目录，然后 docker compose up -d
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${DB_NAME:-media_server}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-postgres} -d ${DB_NAME:-media_server}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: redis-server --appendonly yes --requirepass ${REDIS_PASSWORD:-postgres}
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a ${REDIS_PASSWORD:-postgres} ping | grep PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  bbms:
+    image: ${BBMS_IMAGE:-ghcr.io/bbemby/bbms:v1.10.0}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    ports:
+      - "${BBMS_PORT:-8961}:8961"
+    environment:
+      # 数据库连接（容器网络内的 postgres 服务）
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_NAME: ${DB_NAME:-media_server}
+      DB_USER: ${DB_USER:-postgres}
+      DB_PASSWORD: ${DB_PASSWORD:-postgres}
+      # 缓存
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+      REDIS_PASSWORD: ${REDIS_PASSWORD:-postgres}
+      # 首次启动必须设置（≥32 字符），用于创建首个管理员账号
+      FYMS_SETUP_TOKEN: ${FYMS_SETUP_TOKEN:-change-me-to-a-long-random-setup-token-32chars}
+      # 媒体根目录白名单（容器内路径）
+      FYMS_MEDIA_ROOTS: ${FYMS_MEDIA_ROOTS:-/media}
+      # 节点角色与显示名
+      FYMS_NODE_ROLE: ${FYMS_NODE_ROLE:-primary}
+      SERVER_NAME: ${SERVER_NAME:-bbms}
+      FYMS_CONSOLE_LOG_LEVEL: ${FYMS_CONSOLE_LOG_LEVEL:-info}
+      TZ: ${TZ:-Asia/Shanghai}
+    volumes:
+      - bbmsdata:/app/data
+      - ${MEDIA_DIR:-./media}:/media
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:
+  bbmsdata:

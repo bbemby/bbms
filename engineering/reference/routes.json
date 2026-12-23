@@ -1,0 +1,3131 @@
+[
+ {
+  "method": "POST",
+  "path": "/Admin/HistoryMaintenance/Execute",
+  "module": "internal/maintenance/history/httpapi",
+  "function": "RegisterHistoryMaintenanceRoutes",
+  "call_site_va": "0x14d4bf8"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/HistoryMaintenance/Inventory",
+  "module": "internal/maintenance/history/httpapi",
+  "function": "RegisterHistoryMaintenanceRoutes",
+  "call_site_va": "0x14d4ab9"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/HistoryMaintenance/Preview",
+  "module": "internal/maintenance/history/httpapi",
+  "function": "RegisterHistoryMaintenanceRoutes",
+  "call_site_va": "0x14d4b58"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/HistoryMaintenance/Status",
+  "module": "internal/maintenance/history/httpapi",
+  "function": "RegisterHistoryMaintenanceRoutes",
+  "call_site_va": "0x14d4d38"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/HistoryMaintenance/Stop",
+  "module": "internal/maintenance/history/httpapi",
+  "function": "RegisterHistoryMaintenanceRoutes",
+  "call_site_va": "0x14d4c98"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/Ingest/Workers",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a853"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/MediaAccess/Authorize",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1501d83"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/BlockHistory",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1501e44"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/Blocks",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x15023a4"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/MediaAccess/Blocks",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1502465"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Admin/MediaAccess/Blocks/:id",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1502530"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/Config",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1502220"
+ },
+ {
+  "method": "PUT",
+  "path": "/Admin/MediaAccess/Config",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x15022e3"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/Events",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1501fd0"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/Ranking",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x150215a"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/Snapshot",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1501f05"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/Traffic",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1502096"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/UserPolicies",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x15025f6"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/MediaAccess/Users/:userId/Policy",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x15026ba"
+ },
+ {
+  "method": "PUT",
+  "path": "/Admin/MediaAccess/Users/:userId/Policy",
+  "module": "internal/playback/access/httpapi",
+  "function": "RegisterMediaAccessRoutes",
+  "call_site_va": "0x1502780"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Metadata/Coverage",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7af3"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Metrics/Snapshot",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a773"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Notifications/SamplePayload",
+  "module": "internal/notify/httpapi",
+  "function": "RegisterNotifyAdminRoutes",
+  "call_site_va": "0x14fd89a"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Notifications/Subscriptions",
+  "module": "internal/notify/httpapi",
+  "function": "RegisterNotifyAdminRoutes",
+  "call_site_va": "0x14fd4c3"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/Notifications/Subscriptions",
+  "module": "internal/notify/httpapi",
+  "function": "RegisterNotifyAdminRoutes",
+  "call_site_va": "0x14fd584"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Admin/Notifications/Subscriptions/:id",
+  "module": "internal/notify/httpapi",
+  "function": "RegisterNotifyAdminRoutes",
+  "call_site_va": "0x14fd710"
+ },
+ {
+  "method": "PUT",
+  "path": "/Admin/Notifications/Subscriptions/:id",
+  "module": "internal/notify/httpapi",
+  "function": "RegisterNotifyAdminRoutes",
+  "call_site_va": "0x14fd645"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/Notifications/Subscriptions/:id/Test",
+  "module": "internal/notify/httpapi",
+  "function": "RegisterNotifyAdminRoutes",
+  "call_site_va": "0x14fd7d6"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Notifications/SupportedEvents",
+  "module": "internal/notify/httpapi",
+  "function": "RegisterNotifyAdminRoutes",
+  "call_site_va": "0x14fd909"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Overview/MediaCounts",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterOverviewRoutes",
+  "call_site_va": "0x154f536"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/Refresh/Workers",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a933"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/RefreshQueue/Recent",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a5b3"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/RefreshQueue/Retry/:id",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a693"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/RefreshQueue/RetryAllFailed",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a704"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/RefreshQueue/Stats",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a544"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/RefreshQueue/Task/:id",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a624"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/Scrape/Cache/Invalidate",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a7e4"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Scrape/Live",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "registerScrapeLiveRoutes",
+  "call_site_va": "0x15603c6"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Scrape/Live/Stream",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "registerScrapeLiveRoutes",
+  "call_site_va": "0x1560439"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Scrape/Providers/Status",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a304"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/Scrape/Sources/:name/Test",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "registerScrapeLiveRoutes",
+  "call_site_va": "0x15604a8"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/Scrape/Workers",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a8c4"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/ScrapeQueue/Breakdown",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7a84"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/ScrapeQueue/ByItem/:itemId",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a293"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/ScrapeQueue/Recent",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a1b3"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/ScrapeQueue/Retry/:id",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a384"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/ScrapeQueue/RetryAllFailed",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a3f3"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/ScrapeQueue/Stats",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a144"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Admin/ScrapeQueue/Task/:id",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a464"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/ScrapeQueue/Task/:id",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a224"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Admin/ScrapeQueue/Tasks",
+  "module": "internal/tasks/queueview/httpapi",
+  "function": "RegisterAdminQueueRoutes",
+  "call_site_va": "0x155a4d3"
+ },
+ {
+  "method": "POST",
+  "path": "/Admin/Search/Mode",
+  "module": "internal/search/httpapi",
+  "function": "RegisterSearchAdminRoutes",
+  "call_site_va": "0x1531f53"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Search/Status",
+  "module": "internal/search/httpapi",
+  "function": "RegisterSearchAdminRoutes",
+  "call_site_va": "0x1531ee4"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Admin/Security/LoginLimits",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448c48"
+ },
+ {
+  "method": "GET",
+  "path": "/Admin/Security/LoginLimits",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448bd9"
+ },
+ {
+  "method": "GET",
+  "path": "/ApiKeys",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b8d2"
+ },
+ {
+  "method": "POST",
+  "path": "/ApiKeys",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b7f9"
+ },
+ {
+  "method": "DELETE",
+  "path": "/ApiKeys/:keyId",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b9ad"
+ },
+ {
+  "method": "GET",
+  "path": "/Artists",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b0c3"
+ },
+ {
+  "method": "GET",
+  "path": "/Auth/Keys",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b643"
+ },
+ {
+  "method": "POST",
+  "path": "/Auth/Keys",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b569"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Auth/Keys/:keyId",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b720"
+ },
+ {
+  "method": "GET",
+  "path": "/Branding/Configuration",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532fae"
+ },
+ {
+  "method": "GET",
+  "path": "/Channels",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142af71"
+ },
+ {
+  "method": "GET",
+  "path": "/Devices",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142bf20"
+ },
+ {
+  "method": "GET",
+  "path": "/Devices/Info",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142bff9"
+ },
+ {
+  "method": "GET",
+  "path": "/DisplayPreferences/:id",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142adf1"
+ },
+ {
+  "method": "POST",
+  "path": "/DisplayPreferences/:id",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142aecb"
+ },
+ {
+  "method": "GET",
+  "path": "/DisplayPreferences/usersettings",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142ac60"
+ },
+ {
+  "method": "POST",
+  "path": "/DisplayPreferences/usersettings",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142acb1"
+ },
+ {
+  "method": "GET",
+  "path": "/Genres",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485239"
+ },
+ {
+  "method": "GET",
+  "path": "/Internal/Cluster/Assets/File",
+  "module": "internal/cluster/httpapi",
+  "function": "RegisterClusterAssetRoutes",
+  "call_site_va": "0x13baf58"
+ },
+ {
+  "method": "GET",
+  "path": "/Items",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142bec9"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Items/:itemId",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x148488a"
+ },
+ {
+  "method": "GET",
+  "path": "/Items/:itemId",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14844e0"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId",
+  "module": "internal/catalog/httpapi",
+  "function": "RegisterMetadataEditRoute",
+  "call_site_va": "0x13b2864"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId/Delete",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484815"
+ },
+ {
+  "method": "GET",
+  "path": "/Items/:itemId/DeleteInfo",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14847a0"
+ },
+ {
+  "method": "GET",
+  "path": "/Items/:itemId/IdentifyCandidates",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7724"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId/IdentifyCandidates/:candidateId/Apply",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7793"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Items/:itemId/Images/:imageType",
+  "module": "internal/images/httpapi",
+  "function": "RegisterImageManagementRoutes",
+  "call_site_va": "0x145c553"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId/Images/:imageType",
+  "module": "internal/images/httpapi",
+  "function": "RegisterImageManagementRoutes",
+  "call_site_va": "0x145c4e4"
+ },
+ {
+  "method": "GET",
+  "path": "/Items/:itemId/PlaybackInfo",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterVideoRoutes",
+  "call_site_va": "0x151ca72"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId/PlaybackInfo",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterVideoRoutes",
+  "call_site_va": "0x151cb25"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId/Refresh",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterRefreshRoutes",
+  "call_site_va": "0x147a093"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId/Scrape",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7564"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId/ScrapeByTmdbId",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7644"
+ },
+ {
+  "method": "GET",
+  "path": "/Items/:itemId/ScrapeHistory",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f76b3"
+ },
+ {
+  "method": "POST",
+  "path": "/Items/:itemId/SearchTmdb",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f75d3"
+ },
+ {
+  "method": "GET",
+  "path": "/Items/:itemId/Similar",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x148446e"
+ },
+ {
+  "method": "GET",
+  "path": "/Items/Counts",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142ba8b"
+ },
+ {
+  "method": "GET",
+  "path": "/Items/Resume",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484388"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/:id/ScrapeConfig",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeConfigRoutes",
+  "call_site_va": "0x14f7cb3"
+ },
+ {
+  "method": "PUT",
+  "path": "/Library/:id/ScrapeConfig",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeConfigRoutes",
+  "call_site_va": "0x14f7d24"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/ActorImages/BackfillAll",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6907"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/ActorImages/Summary",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6980"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Actors",
+  "module": "internal/catalog/httpapi",
+  "function": "RegisterActorRoutes",
+  "call_site_va": "0x13b2544"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/Actors/:id",
+  "module": "internal/catalog/httpapi",
+  "function": "RegisterActorRoutes",
+  "call_site_va": "0x13b2704"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Actors/:id",
+  "module": "internal/catalog/httpapi",
+  "function": "RegisterActorRoutes",
+  "call_site_va": "0x13b2624"
+ },
+ {
+  "method": "PATCH",
+  "path": "/Library/Actors/:id",
+  "module": "internal/catalog/httpapi",
+  "function": "RegisterActorRoutes",
+  "call_site_va": "0x13b2693"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Actors/BulkDelete",
+  "module": "internal/catalog/httpapi",
+  "function": "RegisterActorRoutes",
+  "call_site_va": "0x13b25b3"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Backfill/Config",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6d1a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Backfill/Config",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6de3"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Backfill/Progress",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6bda"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Backfill/QueueStats",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6c4f"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Backfill/Reset/EpisodeImage",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6f71"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Backfill/Reset/Quality",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6eaa"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Backfill/Start",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6a47"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Backfill/Stop",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterMetadataTaskRoutes",
+  "call_site_va": "0x14f6b11"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Browse",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x148506f"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/BrowseDirectories",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14850e7"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/CoverArt/GenerateAll",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484e67"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/CoverArt/Styles",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484def"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/DisplayOrder",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485503"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/DisplayOrder",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x148543a"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/ExplicitLibraries",
+  "module": "internal/library/httpapi",
+  "function": "registerExplicitLibraryRoutes",
+  "call_site_va": "0x1482623"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/ExplicitLibraries",
+  "module": "internal/library/httpapi",
+  "function": "registerExplicitLibraryRoutes",
+  "call_site_va": "0x14826e4"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/ExplicitLibraries/:id",
+  "module": "internal/library/httpapi",
+  "function": "registerExplicitLibraryRoutes",
+  "call_site_va": "0x1482936"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/ExplicitLibraries/:id/Binding",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b440"
+ },
+ {
+  "method": "PUT",
+  "path": "/Library/ExplicitLibraries/:id/Binding",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b37a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/ExplicitLibraries/:id/Members",
+  "module": "internal/library/httpapi",
+  "function": "registerExplicitLibraryRoutes",
+  "call_site_va": "0x14829fa"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/ExplicitLibraries/:id/Members/:itemId",
+  "module": "internal/library/httpapi",
+  "function": "registerExplicitLibraryRoutes",
+  "call_site_va": "0x1482ac0"
+ },
+ {
+  "method": "PUT",
+  "path": "/Library/ExplicitLibraries/:id/Members/Order",
+  "module": "internal/library/httpapi",
+  "function": "registerExplicitLibraryRoutes",
+  "call_site_va": "0x1482b83"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/AutoRematch",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b8da"
+ },
+ {
+  "method": "PUT",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/AutoSync",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b9a0"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Decisions",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152bd76"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Decisions",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152bcb0"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Entries",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b503"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/FetchLatest",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b5c4"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Override",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152bbe5"
+ },
+ {
+  "method": "PUT",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Override",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152bb24"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Rematch",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b685"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Runs",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b750"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Runs/:runId",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b816"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/ExplicitLibraries/:id/Ranking/Status",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152ba63"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/ExplicitLibraries/BulkEnable",
+  "module": "internal/library/httpapi",
+  "function": "registerExplicitLibraryRoutes",
+  "call_site_va": "0x14827a5"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/ExplicitLibraries/Items/Search",
+  "module": "internal/library/httpapi",
+  "function": "registerExplicitLibraryRoutes",
+  "call_site_va": "0x1482870"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/IngestFilter/Cases",
+  "module": "internal/ingestion/httpapi",
+  "function": "registerIngestFilterRoutes",
+  "call_site_va": "0x14723e0"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/IngestFilter/Cases/:id",
+  "module": "internal/ingestion/httpapi",
+  "function": "registerIngestFilterRoutes",
+  "call_site_va": "0x147242e"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/IngestFilter/Hide",
+  "module": "internal/ingestion/httpapi",
+  "function": "registerIngestFilterRoutes",
+  "call_site_va": "0x14724ce"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/IngestFilter/Preview",
+  "module": "internal/ingestion/httpapi",
+  "function": "registerIngestFilterRoutes",
+  "call_site_va": "0x1472480"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/IngestFilter/Rules",
+  "module": "internal/ingestion/httpapi",
+  "function": "registerIngestFilterRoutes",
+  "call_site_va": "0x1472343"
+ },
+ {
+  "method": "PUT",
+  "path": "/Library/IngestFilter/Rules",
+  "module": "internal/ingestion/httpapi",
+  "function": "registerIngestFilterRoutes",
+  "call_site_va": "0x1472391"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Media/Updated",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterMonitoringRoutes",
+  "call_site_va": "0x1479d64"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/MediaFolders",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484239"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/MergeVersions",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484ffa"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Monitoring/Reload",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterMonitoringRoutes",
+  "call_site_va": "0x1479e44"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Monitoring/Status",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterMonitoringRoutes",
+  "call_site_va": "0x1479dd3"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Platforms",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14855ca"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x148575a"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/Platforms/:id",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1486183"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/:id/Disable",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485cd1"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/:id/Enable",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485c0a"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/Platforms/:id/Image",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485e63"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/:id/Image/Generate",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485d9a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/:id/Rename",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485f2a"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/Platforms/:id/Values",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14860ba"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/:id/Values",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485ff1"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/Batch",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485a7a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/CoverArt/GenerateAll",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485b43"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Platforms/Discover",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14859b1"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/Latest",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485823"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Platforms/Logo",
+  "module": "internal/images/httpapi",
+  "function": "RegisterImageRoutes",
+  "call_site_va": "0x1452748"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/OnlineLatest",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14858ea"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/Rescrape",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterPlatformTaskRoutes",
+  "call_site_va": "0x14f71e3"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Platforms/Rescrape/Progress",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterPlatformTaskRoutes",
+  "call_site_va": "0x14f72aa"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/Scan",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterPlatformTaskRoutes",
+  "call_site_va": "0x14f711a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/ScanFilename",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x148624a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Platforms/SortOrder",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1486311"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Probe/Progress",
+  "module": "internal/mediafile/probe/httpapi",
+  "function": "RegisterProbeRoutes",
+  "call_site_va": "0x14f07a4"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Probe/Start",
+  "module": "internal/mediafile/probe/httpapi",
+  "function": "RegisterProbeRoutes",
+  "call_site_va": "0x14f06c4"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Probe/Stop",
+  "module": "internal/mediafile/probe/httpapi",
+  "function": "RegisterProbeRoutes",
+  "call_site_va": "0x14f0733"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Ranking/AutoRematch",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b125"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Ranking/AutoRematch",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b1f0"
+ },
+ {
+  "method": "PUT",
+  "path": "/Library/Ranking/AutoSync",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b2b6"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Ranking/BulkSync",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152b064"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Ranking/BulkSync",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152afa3"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Ranking/Connectors",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152aa43"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Ranking/Connectors",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152ab04"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/Ranking/Connectors/:id",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152ac90"
+ },
+ {
+  "method": "PUT",
+  "path": "/Library/Ranking/Connectors/:id",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152abc5"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Ranking/Connectors/:id/Import",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152aee0"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Ranking/Connectors/:id/Lists",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152ae1a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Ranking/Connectors/:id/Probe",
+  "module": "internal/ranking/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x152ad56"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Refresh",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterRefreshRoutes",
+  "call_site_va": "0x147a024"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Refresh/Metadata",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterRefreshRoutes",
+  "call_site_va": "0x147a1c4"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Scan/Progress",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterRefreshRoutes",
+  "call_site_va": "0x147a152"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Scan/Stop",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterMonitoringRoutes",
+  "call_site_va": "0x1479eb3"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Scrape/All",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7953"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Scrape/Missing",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7a12"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Scrape/Progress",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeProgressRoute",
+  "call_site_va": "0x14f7404"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Scrape/Stop",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f79c4"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Scrape/Task/:taskId/ApplyCandidate",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f78e4"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Scrape/Unmatched",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7804"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Scrape/Unmatched/Apply",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeRoutes",
+  "call_site_va": "0x14f7873"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/State",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484968"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/Tasks/Summary",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484f31"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/VirtualFolders",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14845ca"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/VirtualFolders",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14848f9"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484555"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/VirtualFolders/:id",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484a48"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/VirtualFolders/:id/Image",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484d80"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/:id/Image",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484c20"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/:id/Image/Generate",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484d0a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/:id/ImageUrl",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484c95"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/:id/Refresh",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterRefreshRoutes",
+  "call_site_va": "0x147a104"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/:id/Visibility",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484baa"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/Add",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484ac0"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/Name",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484640"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Library/VirtualFolders/Paths",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x148472a"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/Paths",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14846b5"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/VirtualFolders/Query",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14849d9"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/SortOrder",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485371"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/VirtualFolders/Update",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484b35"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/VirtualLibraries",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485691"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/WebFavorites",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1483f28"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/WebResume",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1483eb9"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/WebSearch",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1483dd9"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/WebSearch/People",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1483e48"
+ },
+ {
+  "method": "GET",
+  "path": "/Library/WebViews",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1483d69"
+ },
+ {
+  "method": "POST",
+  "path": "/Library/Webhook/CloudDrive",
+  "module": "internal/ingestion/httpapi",
+  "function": "RegisterWebhookRoutes",
+  "call_site_va": "0x147ac38"
+ },
+ {
+  "method": "GET",
+  "path": "/LiveTv/Channels",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b165"
+ },
+ {
+  "method": "GET",
+  "path": "/LiveTv/Info",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b114"
+ },
+ {
+  "method": "GET",
+  "path": "/LiveTv/Programs",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b1c0"
+ },
+ {
+  "method": "GET",
+  "path": "/Mcp/Audit",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee78e"
+ },
+ {
+  "method": "POST",
+  "path": "/Mcp/Keys/:id/Scopes",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee82e"
+ },
+ {
+  "method": "GET",
+  "path": "/Mcp/Proposals",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee8ce"
+ },
+ {
+  "method": "GET",
+  "path": "/Mcp/Proposals/:id",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee96e"
+ },
+ {
+  "method": "POST",
+  "path": "/Mcp/Proposals/:id/Execute",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14eeaae"
+ },
+ {
+  "method": "POST",
+  "path": "/Mcp/Proposals/:id/Items",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14eea0e"
+ },
+ {
+  "method": "POST",
+  "path": "/Mcp/Proposals/:id/Reject",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14eeb4e"
+ },
+ {
+  "method": "GET",
+  "path": "/Mcp/Scopes",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee5a8"
+ },
+ {
+  "method": "GET",
+  "path": "/Mcp/Settings",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee64e"
+ },
+ {
+  "method": "POST",
+  "path": "/Mcp/Settings",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee6ee"
+ },
+ {
+  "method": "GET",
+  "path": "/Notifications",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b211"
+ },
+ {
+  "method": "GET",
+  "path": "/Notifications/:userId/Summary",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b2b3"
+ },
+ {
+  "method": "GET",
+  "path": "/Notifications/Types",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b262"
+ },
+ {
+  "method": "GET",
+  "path": "/Persons",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142c492"
+ },
+ {
+  "method": "GET",
+  "path": "/Persons/:name",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142c56d"
+ },
+ {
+  "method": "GET",
+  "path": "/Plugins",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142af20"
+ },
+ {
+  "method": "GET",
+  "path": "/Search/Hints",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142c0d2"
+ },
+ {
+  "method": "GET",
+  "path": "/Sessions",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142ab2e"
+ },
+ {
+  "method": "POST",
+  "path": "/Sessions/:sessionId/Message",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142c28b"
+ },
+ {
+  "method": "POST",
+  "path": "/Sessions/:sessionId/Playing/Stop",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142c1ad"
+ },
+ {
+  "method": "POST",
+  "path": "/Sessions/Capabilities/Full",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142c2e0"
+ },
+ {
+  "method": "POST",
+  "path": "/Sessions/Logout",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x14490f9"
+ },
+ {
+  "method": "POST",
+  "path": "/Sessions/Playing",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1511cc4"
+ },
+ {
+  "method": "POST",
+  "path": "/Sessions/Playing/Progress",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1511d33"
+ },
+ {
+  "method": "POST",
+  "path": "/Sessions/Playing/Stopped",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1511da4"
+ },
+ {
+  "method": "GET",
+  "path": "/Shows/:seriesId/Episodes",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b46b"
+ },
+ {
+  "method": "GET",
+  "path": "/Shows/:seriesId/Seasons",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b38d"
+ },
+ {
+  "method": "GET",
+  "path": "/Shows/NextUp",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142b04b"
+ },
+ {
+  "method": "POST",
+  "path": "/Startup/Complete",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1449038"
+ },
+ {
+  "method": "GET",
+  "path": "/Startup/Configuration",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1449086"
+ },
+ {
+  "method": "GET",
+  "path": "/Startup/User",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448f98"
+ },
+ {
+  "method": "POST",
+  "path": "/Startup/User",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448fe6"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/ActiveSessions",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142ac0b"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/BreakdownReport",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154f859"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/DailyActivity",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154f779"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/DeviceRanking",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154faf9"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/HourlyReport",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154f7e8"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/MediaRanking",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154fa19"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/MediaTraffic",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154f9a8"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/PlaybackClients",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154fa88"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/RecentPlayback",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154f8c8"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/UserActivity",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154f708"
+ },
+ {
+  "method": "GET",
+  "path": "/Stats/UserUsageRanking",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154f939"
+ },
+ {
+  "method": "GET",
+  "path": "/Studios",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1483f99"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Backup",
+  "module": "internal/maintenance/backup/httpapi",
+  "function": "RegisterBackupRoutes",
+  "call_site_va": "0x14cc904"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Backups",
+  "module": "internal/maintenance/backup/httpapi",
+  "function": "RegisterBackupRoutes",
+  "call_site_va": "0x14cc973"
+ },
+ {
+  "method": "DELETE",
+  "path": "/System/Backups/:filename",
+  "module": "internal/maintenance/backup/httpapi",
+  "function": "RegisterBackupRoutes",
+  "call_site_va": "0x14ccb33"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Backups/:filename",
+  "module": "internal/maintenance/backup/httpapi",
+  "function": "RegisterBackupRoutes",
+  "call_site_va": "0x14cca53"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Backups/:filename/Summary",
+  "module": "internal/maintenance/backup/httpapi",
+  "function": "RegisterBackupRoutes",
+  "call_site_va": "0x14ccac4"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Backups/Upload",
+  "module": "internal/maintenance/backup/httpapi",
+  "function": "RegisterBackupRoutes",
+  "call_site_va": "0x14cc9e4"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Cluster",
+  "module": "internal/cluster/httpapi",
+  "function": "RegisterClusterAdminRoutes",
+  "call_site_va": "0x13bc203"
+ },
+ {
+  "method": "DELETE",
+  "path": "/System/Cluster/Nodes",
+  "module": "internal/cluster/httpapi",
+  "function": "RegisterClusterAdminRoutes",
+  "call_site_va": "0x13bc2c4"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Config/Scrape/Defaults",
+  "module": "internal/metadata/httpapi",
+  "function": "RegisterScrapeConfigRoutes",
+  "call_site_va": "0x14f7c44"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Configuration",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532ea0"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Configuration",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532f0f"
+ },
+ {
+  "method": "POST",
+  "path": "/System/EmbyMigrate",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448b69"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Info",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532ba4"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Info/Public",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532bf2"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Logs",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1533020"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Metrics",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterSystemMetricsRoutes",
+  "call_site_va": "0x1555644"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Metrics/stream",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterSystemMetricsRoutes",
+  "call_site_va": "0x15556b3"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Ping",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532d00"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Ping",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532d4e"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Restart",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532dc0"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Restore",
+  "module": "internal/maintenance/backup/httpapi",
+  "function": "RegisterBackupRoutes",
+  "call_site_va": "0x14ccba4"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Shutdown",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532e2f"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Update/Apply",
+  "module": "internal/maintenance/updater/httpapi",
+  "function": "RegisterUpdateRoutes",
+  "call_site_va": "0x14d7893"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Update/ApplyVersion",
+  "module": "internal/maintenance/updater/httpapi",
+  "function": "RegisterUpdateRoutes",
+  "call_site_va": "0x14d7973"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Update/Channel",
+  "module": "internal/maintenance/updater/httpapi",
+  "function": "RegisterUpdateRoutes",
+  "call_site_va": "0x14d7a53"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Update/Check",
+  "module": "internal/maintenance/updater/httpapi",
+  "function": "RegisterUpdateRoutes",
+  "call_site_va": "0x14d7824"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Update/Progress",
+  "module": "internal/maintenance/updater/httpapi",
+  "function": "RegisterUpdateRoutes",
+  "call_site_va": "0x14d77b3"
+ },
+ {
+  "method": "POST",
+  "path": "/System/Update/Rollback",
+  "module": "internal/maintenance/updater/httpapi",
+  "function": "RegisterUpdateRoutes",
+  "call_site_va": "0x14d79e4"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Update/Status",
+  "module": "internal/maintenance/updater/httpapi",
+  "function": "RegisterUpdateRoutes",
+  "call_site_va": "0x14d7744"
+ },
+ {
+  "method": "GET",
+  "path": "/System/Update/Versions",
+  "module": "internal/maintenance/updater/httpapi",
+  "function": "RegisterUpdateRoutes",
+  "call_site_va": "0x14d7904"
+ },
+ {
+  "method": "GET",
+  "path": "/Tags",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14852a8"
+ },
+ {
+  "method": "GET",
+  "path": "/Tasks",
+  "module": "internal/tasks/httpapi",
+  "function": "RegisterTaskCenterRoutes",
+  "call_site_va": "0x15571b0"
+ },
+ {
+  "method": "GET",
+  "path": "/Tasks/:kind",
+  "module": "internal/tasks/httpapi",
+  "function": "RegisterTaskCenterRoutes",
+  "call_site_va": "0x1557400"
+ },
+ {
+  "method": "POST",
+  "path": "/Tasks/:kind/start",
+  "module": "internal/tasks/httpapi",
+  "function": "RegisterTaskCenterRoutes",
+  "call_site_va": "0x15574c3"
+ },
+ {
+  "method": "POST",
+  "path": "/Tasks/:kind/stop",
+  "module": "internal/tasks/httpapi",
+  "function": "RegisterTaskCenterRoutes",
+  "call_site_va": "0x1557584"
+ },
+ {
+  "method": "GET",
+  "path": "/Tasks/chain",
+  "module": "internal/tasks/httpapi",
+  "function": "RegisterTaskCenterRoutes",
+  "call_site_va": "0x1557645"
+ },
+ {
+  "method": "POST",
+  "path": "/Tasks/chain",
+  "module": "internal/tasks/httpapi",
+  "function": "RegisterTaskCenterRoutes",
+  "call_site_va": "0x1557710"
+ },
+ {
+  "method": "GET",
+  "path": "/Tasks/history",
+  "module": "internal/tasks/httpapi",
+  "function": "RegisterTaskCenterRoutes",
+  "call_site_va": "0x155733a"
+ },
+ {
+  "method": "GET",
+  "path": "/Tasks/stream",
+  "module": "internal/tasks/httpapi",
+  "function": "RegisterTaskCenterRoutes",
+  "call_site_va": "0x1557276"
+ },
+ {
+  "method": "GET",
+  "path": "/Users",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448d07"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Users/:userId",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1449248"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1449168"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x14491d9"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId/Authenticate",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x14493a0"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId/Configuration",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x144940f"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId/Configuration/Partial",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1449480"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/FavoriteItems",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142bd0e"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Users/:userId/FavoriteItems/:itemId",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1511fd3"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId/FavoriteItems/:itemId",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1511f64"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/Items",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484008"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/Items/:itemId",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484159"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId/Items/:itemId/HideFromResume",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1512044"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/Items/Latest",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14840e8"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/Items/LatestBatch",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1485159"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/Items/Resume",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484079"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId/Password",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x14492b9"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/PlaybackHistory",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154f699"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/PlayedItems",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142bdeb"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Users/:userId/PlayedItems/:itemId",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1511ef3"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId/PlayedItems/:itemId",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1511e84"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/:userId/Policy",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1449328"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/:userId/Views",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1483cfa"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/AuthenticateByName",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448ece"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Users/FavoriteItems/:itemId",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1512204"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/FavoriteItems/:itemId",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1512193"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/Items",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14842a8"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/Items/:itemId/HideFromResume",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1512273"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/Items/Latest",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14843f9"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/Items/LatestBatch",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14851c8"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/Items/Resume",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x1484319"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/Me",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448de8"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/New",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448e59"
+ },
+ {
+  "method": "DELETE",
+  "path": "/Users/PlayedItems/:itemId",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1512124"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/PlayedItems/:itemId",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x15120b3"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/Public",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448c98"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/Query",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448d79"
+ },
+ {
+  "method": "GET",
+  "path": "/Users/Views",
+  "module": "internal/library/httpapi",
+  "function": "RegisterLibraryRoutes",
+  "call_site_va": "0x14841c8"
+ },
+ {
+  "method": "POST",
+  "path": "/Users/authenticatebyname",
+  "module": "internal/identity/httpapi",
+  "function": "RegisterUserRoutes",
+  "call_site_va": "0x1448f47"
+ },
+ {
+  "method": "GET",
+  "path": "/Videos/:itemId/trailer",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterVideoRoutes",
+  "call_site_va": "0x151d126"
+ },
+ {
+  "method": "HEAD",
+  "path": "/Videos/:itemId/trailer",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterVideoRoutes",
+  "call_site_va": "0x151d1da"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/catalog",
+  "module": "internal/source/online/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x153c3e1"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/categories",
+  "module": "internal/source/online/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x153c4e9"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/detail",
+  "module": "internal/source/online/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x153c5f4"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/favorite",
+  "module": "internal/source/online/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x153c809"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/libraries",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryReads",
+  "call_site_va": "0x153a4c7"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/libraries/:id/cover",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryReads",
+  "call_site_va": "0x153a880"
+ },
+ {
+  "method": "HEAD",
+  "path": "/api/online-media/libraries/:id/cover",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryReads",
+  "call_site_va": "0x153a8e4"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/libraries/:id/facets",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryReads",
+  "call_site_va": "0x153a740"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/libraries/:id/items",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryReads",
+  "call_site_va": "0x153a602"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/config/export",
+  "module": "internal/source/online/httpapi",
+  "function": "registerConfigAdmin",
+  "call_site_va": "0x1539778"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/config/import",
+  "module": "internal/source/online/httpapi",
+  "function": "registerConfigAdmin",
+  "call_site_va": "0x1539818"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/emby",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153806e"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/emby",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153810e"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/engines",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x15390c6"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/export",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153916e"
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/online-media/manage/groups/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x1539fae"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/groups/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x1539dc0"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/groups/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x1539eb9"
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/online-media/manage/groups/:id/members/:member",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x153a0a0"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/groups/backfill",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x1539c2e"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/groups/backfill",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x1539cce"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/groups/settings",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x1539918"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/groups/settings",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x15399b8"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/groups/titles",
+  "module": "internal/source/online/httpapi",
+  "function": "registerGroupAdmin",
+  "call_site_va": "0x1539aef"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/import",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1539078"
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/online-media/manage/libraries/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b84e"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/libraries/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b660"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/libraries/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b759"
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/online-media/manage/libraries/:id/cover",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153bc20"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/libraries/:id/cover",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153bd19"
+ },
+ {
+  "method": "HEAD",
+  "path": "/api/online-media/manage/libraries/:id/cover",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153bd80"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/libraries/:id/cover/generate",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153bb2e"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/libraries/:id/rules",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b940"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/libraries/:id/rules",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153ba39"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/libraries/by-categories",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b56e"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/libraries/by-site",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b42e"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/libraries/category-matrix",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b10e"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/libraries/defaults",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b1ae"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/libraries/group-dictionary",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b24e"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/libraries/group-dictionary",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b2ee"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/libraries/group-dictionary/reset",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b38e"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/libraries/name-match",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryAdmin",
+  "call_site_va": "0x153b4ce"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/library-new-notify",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x15381ae"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/library-new-notify",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153824e"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/line-health",
+  "module": "internal/source/online/httpapi",
+  "function": "registerHealthAdmin",
+  "call_site_va": "0x153a198"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/rules/eval",
+  "module": "internal/source/online/httpapi",
+  "function": "registerRuleAdmin",
+  "call_site_va": "0x153d8f8"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/rules/test",
+  "module": "internal/source/online/httpapi",
+  "function": "registerRuleAdmin",
+  "call_site_va": "0x153d858"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/site-tests",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x15388ee"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/sites",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153842e"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/sites",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153856e"
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/online-media/manage/sites/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1538759"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/sites/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1538660"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/sites/:id/category-pages",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1538fd9"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/sites/:id/check",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1538ad9"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/sites/:id/export",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1539260"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/sites/:id/line-health/reset",
+  "module": "internal/source/online/httpapi",
+  "function": "registerHealthAdmin",
+  "call_site_va": "0x153a288"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/sites/:id/mirrors",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1538bce"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/sites/:id/mirrors/refresh",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1538cc0"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/sites/:id/priority",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x15389e0"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/sites/:id/removal",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153884e"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/sites/:id/restore-unavailable",
+  "module": "internal/source/online/httpapi",
+  "function": "registerHealthAdmin",
+  "call_site_va": "0x153a380"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/sites/:id/sync",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1538dd9"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/sites/:id/sync-category",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1538ee0"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/sites/traffic",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x15384ce"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/subscriptions",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1539302"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/subscriptions",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x15393a2"
+ },
+ {
+  "method": "DELETE",
+  "path": "/api/online-media/manage/subscriptions/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153958e"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/subscriptions/:id",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1539499"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/manage/subscriptions/:id/refresh",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x1539680"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/sync-settings",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x15382ee"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/manage/sync-settings",
+  "module": "internal/source/online/httpapi",
+  "function": "registerAdmin",
+  "call_site_va": "0x153838e"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/sync/runs",
+  "module": "internal/source/online/httpapi",
+  "function": "registerSyncRunsAdmin",
+  "call_site_va": "0x153da40"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/manage/sync/runs/latest",
+  "module": "internal/source/online/httpapi",
+  "function": "registerSyncRunsAdmin",
+  "call_site_va": "0x153dae8"
+ },
+ {
+  "method": "POST",
+  "path": "/api/online-media/play",
+  "module": "internal/source/online/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x153c92d"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/poster",
+  "module": "internal/source/online/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x153c268"
+ },
+ {
+  "method": "HEAD",
+  "path": "/api/online-media/poster",
+  "module": "internal/source/online/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x153c2d4"
+ },
+ {
+  "method": "PUT",
+  "path": "/api/online-media/progress",
+  "module": "internal/playback/httpapi",
+  "function": "RegisterPlaybackRoutes",
+  "call_site_va": "0x1511e13"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/search",
+  "module": "internal/source/online/httpapi",
+  "function": "registerLibraryReads",
+  "call_site_va": "0x153a9d9"
+ },
+ {
+  "method": "GET",
+  "path": "/api/online-media/shelf",
+  "module": "internal/source/online/httpapi",
+  "function": "RegisterRoutes",
+  "call_site_va": "0x153c701"
+ },
+ {
+  "method": "GET",
+  "path": "/emby/emby_users/:configId",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterEmbyCompatRoutes",
+  "call_site_va": "0x143f736"
+ },
+ {
+  "method": "GET",
+  "path": "/emby/gap_scan/result",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterEmbyCompatRoutes",
+  "call_site_va": "0x143fbd0"
+ },
+ {
+  "method": "POST",
+  "path": "/emby/gap_scan/start",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterEmbyCompatRoutes",
+  "call_site_va": "0x143fa44"
+ },
+ {
+  "method": "GET",
+  "path": "/emby/gap_scan/status",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterEmbyCompatRoutes",
+  "call_site_va": "0x143fb05"
+ },
+ {
+  "method": "POST",
+  "path": "/emby/library_check",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterEmbyCompatRoutes",
+  "call_site_va": "0x143f983"
+ },
+ {
+  "method": "GET",
+  "path": "/emby/media_stats",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterEmbyCompatRoutes",
+  "call_site_va": "0x143f7fa"
+ },
+ {
+  "method": "POST",
+  "path": "/emby/season_episodes_check",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterEmbyCompatRoutes",
+  "call_site_va": "0x143f8c0"
+ },
+ {
+  "method": "GET",
+  "path": "/mcp",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee525"
+ },
+ {
+  "method": "POST",
+  "path": "/mcp",
+  "module": "internal/mcp/httpapi",
+  "function": "RegisterMCPRoutes",
+  "call_site_va": "0x14ee46b"
+ },
+ {
+  "method": "GET",
+  "path": "/system/info",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532c64"
+ },
+ {
+  "method": "GET",
+  "path": "/system/info/public",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532cb2"
+ },
+ {
+  "method": "GET",
+  "path": "/user_usage_stats/:type/BreakdownReport",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154fcb9"
+ },
+ {
+  "method": "GET",
+  "path": "/user_usage_stats/HourlyReport",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154fc48"
+ },
+ {
+  "method": "GET",
+  "path": "/user_usage_stats/PlayActivity",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154fbd9"
+ },
+ {
+  "method": "GET",
+  "path": "/user_usage_stats/RecentPlayback",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154fd28"
+ },
+ {
+  "method": "GET",
+  "path": "/user_usage_stats/UserUsageRanking",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154fd99"
+ },
+ {
+  "method": "POST",
+  "path": "/user_usage_stats/submit_custom_query",
+  "module": "internal/httpapi/compat",
+  "function": "RegisterCompatRoutes",
+  "call_site_va": "0x142c3b9"
+ },
+ {
+  "method": "GET",
+  "path": "/user_usage_stats/user_activity",
+  "module": "internal/stats/httpapi",
+  "function": "RegisterStatsRoutes",
+  "call_site_va": "0x154fb68"
+ },
+ {
+  "method": "GET",
+  "path": "/web/ConfigurationPage",
+  "module": "internal/settings/httpapi",
+  "function": "RegisterSystemRoutes",
+  "call_site_va": "0x1532f60"
+ },
+ {
+  "method": "STATIC",
+  "path": "/web/dist",
+  "module": "internal/app",
+  "function": "Run",
+  "call_site_va": "0x15a4600"
+ }
+]

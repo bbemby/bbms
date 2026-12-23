@@ -1,0 +1,48 @@
+{
+  "routes_total": 447,
+  "routes_by_method": {
+    "POST": 164,
+    "GET": 218,
+    "DELETE": 34,
+    "PUT": 25,
+    "PATCH": 1,
+    "HEAD": 4,
+    "STATIC": 1
+  },
+  "routes_by_module": {
+    "internal/maintenance/history/httpapi": 5,
+    "internal/tasks/queueview/httpapi": 22,
+    "internal/playback/access/httpapi": 14,
+    "internal/metadata/httpapi": 31,
+    "internal/notify/httpapi": 7,
+    "internal/stats/httpapi": 20,
+    "internal/search/httpapi": 2,
+    "internal/identity/httpapi": 23,
+    "internal/httpapi/compat": 44,
+    "internal/settings/httpapi": 13,
+    "internal/library/httpapi": 77,
+    "internal/cluster/httpapi": 3,
+    "internal/catalog/httpapi": 6,
+    "internal/images/httpapi": 3,
+    "internal/playback/httpapi": 18,
+    "internal/ingestion/httpapi": 16,
+    "internal/ranking/httpapi": 26,
+    "internal/mediafile/probe/httpapi": 3,
+    "internal/mcp/httpapi": 12,
+    "internal/maintenance/backup/httpapi": 7,
+    "internal/maintenance/updater/httpapi": 8,
+    "internal/tasks/httpapi": 8,
+    "internal/source/online/httpapi": 78,
+    "internal/app": 1
+  },
+  "mcp_tools_total": 15,
+  "mcp_tools_by_scope": {
+    "read:library": 4,
+    "read:ops": 2,
+    "write:maintenance": 3,
+    "propose:maintenance": 3,
+    "read:stats": 3
+  },
+  "migrations": 172,
+  "database_tables": 91
+}

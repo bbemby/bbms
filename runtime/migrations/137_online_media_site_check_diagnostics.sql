@@ -1,0 +1,3 @@
+ALTER TABLE online_media_sites
+    ADD COLUMN IF NOT EXISTS check_reason TEXT NOT NULL DEFAULT '',
+    ADD COLUMN IF NOT EXISTS check_detail TEXT NOT NULL DEFAULT '';
