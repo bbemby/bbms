@@ -26,7 +26,7 @@ jobs:
         run: python tools/assemble_image.py
 
       - name: Verify archive checksum
-        run: sha256sum -c dist/bbms-v1.10.0-amd64.tar.gz.sha256
+        run: (cd dist && sha256sum -c bbms-v1.10.0-amd64.tar.gz.sha256)
 
       - name: Load image
         run: |
@@ -44,13 +44,15 @@ jobs:
         run: |
           set -e
           OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          SRC="ghcr.io/bbemby/bbms:latest"
           TAGS="v1.10.0 latest"
           if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
-            VTAG="${GITHUB_REF_NAME#v}"
-            docker tag "ghcr.io/${OWNER}/bbms:latest" "ghcr.io/${OWNER}/bbms:${GITHUB_REF_NAME}"
-            docker push "ghcr.io/${OWNER}/bbms:${GITHUB_REF_NAME}"
+            VTAG="${GITHUB_REF_NAME}"
+            docker tag "$SRC" "ghcr.io/${OWNER}/bbms:${VTAG}"
+            docker push "ghcr.io/${OWNER}/bbms:${VTAG}"
+            TAGS="latest v1.10.0"
           fi
           for t in $TAGS; do
-            docker tag "bbms:latest" "ghcr.io/${OWNER}/bbms:${t}"
+            docker tag "$SRC" "ghcr.io/${OWNER}/bbms:${t}"
             docker push "ghcr.io/${OWNER}/bbms:${t}"
           done
