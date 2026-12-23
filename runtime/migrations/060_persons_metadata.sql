@@ -1,5 +1,5 @@
 -- 060_persons_metadata.sql
--- 完整保存第三方刮削器(mdc-ng 等)回写的演员资料，使 fyms 的 /Persons、/Persons/{Name}、
+-- 完整保存第三方刮削器(mdc-ng 等)回写的演员资料，使 bbms 的 /Persons、/Persons/{Name}、
 -- /Items/{personId} 能像真实 Emby 一样把这些字段吐还给其它客户端。
 -- 原 persons 表只有 overview / tmdb_person_id 两个可存字段，其余全被丢弃。
 

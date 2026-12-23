@@ -6,7 +6,7 @@
 | --- | --- |
 | GHCR 带版本 | `ghcr.io/bbemby/bbms:v1.10.0` |
 | GHCR 最新 | `ghcr.io/bbemby/bbms:latest` |
-| GHCR manifest digest | `sha256:f09dcca04bd138af69e097d9cb22ae0342ddb3cf5b4d8065c2d01c1cb1f698d7`（两个标签一致，config digest `sha256:9733f0e2c4813be644a823d721525a7974556abe44d913638e753a364879c0e8`） |
+| GHCR manifest digest | `sha256:f09dcca04bd138af69e097d9cb22ae0342ddb3cf5b4d8065c2d01c1cb1f698d7`（两个标签一致，config digest `sha256:45368b33d6276ac94a4ee9ea1a15c818bea08c5fbfb289eaa2038c99376325d5`） |
 | 离线归档标签 | `ghcr.io/bbemby/bbms:v1.10.0`、`ghcr.io/bbemby/bbms:latest`、`bbms:v1.10.0`、`bbms:latest` |
 
 平台 `linux/amd64`。镜像基于 Debian bookworm-slim，内置 ffmpeg/ffprobe、CA 证书、libstdc++6，运行用户 UID/GID `1000:1000`，工作目录 `/app`，入口 `/app/entrypoint.sh`，主程序 `/app/bbms`，暴露 8961。
@@ -27,12 +27,12 @@
 | 项 | 值 |
 | --- | --- |
 | 文件 | `dist/bbms-v1.10.0-amd64.tar.gz` |
-| 大小 | 244,834,938 字节 |
-| SHA-256 | `79094035d00016d9d6a5f9c6c857886edba1f48eee5403f6728f2467650aeb7f` |
-| OCI manifest digest（仓库内 `images/bbms/manifest.json`） | `sha256:6927e685e4daa276b89fa6655c2b6c7a6cfb6ced6b6de5cb3c50a9a920171745` |
+| 大小 | 244,834,740 字节 |
+| SHA-256 | `6e47287966ce4bac5c8a56d8d064d5a1dd8f8e3154ae30f15feb7668dcacfc0e` |
+| OCI manifest digest（仓库内 `images/bbms/manifest.json`） | `sha256:42b9a277931723554ef8c490ba0b66712b4cb126f2d7e1184a2a3f491de0eebd` |
 | GHCR 实际发布 manifest（Docker v2 schema，内容同上） | `sha256:f09dcca04bd138af69e097d9cb22ae0342ddb3cf5b4d8065c2d01c1cb1f698d7` |
-| OCI config digest | `sha256:9733f0e2c4813be644a823d721525a7974556abe44d913638e753a364879c0e8` |
-| `/app/bbms` SHA-256 | `f277e0a7ea3c63c74af51c9e047ad8e27777e17d699ada25eb6b86b0441ceff6` |
+| OCI config digest | `sha256:45368b33d6276ac94a4ee9ea1a15c818bea08c5fbfb289eaa2038c99376325d5` |
+| `/app/bbms` SHA-256 | `ff10f7578f7c823d810a6fd39f580e5f866271cb189341f35851844786bcc9ee` |
 
 ## 层结构
 
@@ -42,11 +42,11 @@
 | --- | --- | --- |
 | 0 | Debian bookworm 基础系统 | 根文件系统骨架 |
 | 1 | 运行时依赖 | `apt` 安装的 `ca-certificates`、`ffmpeg`、`libstdc++6` |
-| 2 | 用户层 | 创建 `fyms` 用户（UID/GID 1000）与 home 目录 |
+| 2 | 用户层 | 创建 `bbms` 用户（UID/GID 1000）与 home 目录 |
 | 3 | 工作目录层 | `WORKDIR /app` |
 | 4 | 应用层 | `/app/bbms` 可执行文件（97,288,352 字节，0755） |
 | 5 | 迁移脚本层 | `/app/migrations/` 下 172 个 SQL 文件 |
-| 6 | 数据目录层 | `/app/data/{logs,cache/images,update}`，属主 fyms |
+| 6 | 数据目录层 | `/app/data/{logs,cache/images,update}`，属主 bbms |
 | 7 | 入口层 | `/app/entrypoint.sh` |
 | 8 | 发行层 | 最终 `entrypoint.sh`（`exec /app/bbms "$@"`）与镜像标签、环境变量默认值 |
 

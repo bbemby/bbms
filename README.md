@@ -27,8 +27,8 @@ docker run -d --name bbms \
   -e DATABASE_URL='postgres://postgres:postgres@host.docker.internal:5432/media_server?sslmode=disable' \
   -e REDIS_HOST=host.docker.internal \
   -e REDIS_PASSWORD=postgres \
-  -e FYMS_SETUP_TOKEN='请替换为至少32位随机字符串用于初始化管理员' \
-  -e FYMS_MEDIA_ROOTS='/media' \
+  -e BBMS_SETUP_TOKEN='请替换为至少32位随机字符串用于初始化管理员' \
+  -e BBMS_MEDIA_ROOTS='/media' \
   ghcr.io/bbemby/bbms:v1.10.0
 ```
 

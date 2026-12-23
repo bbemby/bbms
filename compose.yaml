@@ -50,13 +50,13 @@ services:
       REDIS_PORT: "6379"
       REDIS_PASSWORD: ${REDIS_PASSWORD:-postgres}
       # 首次启动必须设置（≥32 字符），用于创建首个管理员账号
-      FYMS_SETUP_TOKEN: ${FYMS_SETUP_TOKEN:-change-me-to-a-long-random-setup-token-32chars}
+      BBMS_SETUP_TOKEN: ${BBMS_SETUP_TOKEN:-change-me-to-a-long-random-setup-token-32chars}
       # 媒体根目录白名单（容器内路径）
-      FYMS_MEDIA_ROOTS: ${FYMS_MEDIA_ROOTS:-/media}
+      BBMS_MEDIA_ROOTS: ${BBMS_MEDIA_ROOTS:-/media}
       # 节点角色与显示名
-      FYMS_NODE_ROLE: ${FYMS_NODE_ROLE:-primary}
+      BBMS_NODE_ROLE: ${BBMS_NODE_ROLE:-primary}
       SERVER_NAME: ${SERVER_NAME:-bbms}
-      FYMS_CONSOLE_LOG_LEVEL: ${FYMS_CONSOLE_LOG_LEVEL:-info}
+      BBMS_CONSOLE_LOG_LEVEL: ${BBMS_CONSOLE_LOG_LEVEL:-info}
       TZ: ${TZ:-Asia/Shanghai}
     volumes:
       - bbmsdata:/app/data

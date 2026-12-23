@@ -12,11 +12,11 @@ docker compose logs -f --tail 100 bbms
 
 ## 日志与指标
 
-- 容器标准输出/文件日志：`/app/data/logs/`，级别由 `FYMS_CONSOLE_LOG_LEVEL`/`FYMS_FILE_LOG_LEVEL` 控制。
+- 容器标准输出/文件日志：`/app/data/logs/`，级别由 `BBMS_CONSOLE_LOG_LEVEL`/`BBMS_FILE_LOG_LEVEL` 控制。
 - 系统指标：`GET /System/Metrics` 及 SSE 流 `/System/Metrics/stream`（管理端“监控”页面）。
 - 运行状态：`GET /System/Info`、`GET /System/Info/Public`、`GET /System/Ping`（无需鉴权）。
-- 慢 SQL：设置 `FYMS_SQL_SLOW_MS` 后写入日志。
-- 调试：`FYMS_PPROF_ADDR=127.0.0.1:6060` 时启用 net/http/pprof（默认关闭）。
+- 慢 SQL：设置 `BBMS_SQL_SLOW_MS` 后写入日志。
+- 调试：`BBMS_PPROF_ADDR=127.0.0.1:6060` 时启用 net/http/pprof（默认关闭）。
 
 ## 在线源与刮削
 
@@ -54,17 +54,17 @@ docker compose logs -f --tail 100 bbms
 
 ## 集群（可选）
 
-- 主节点：`FYMS_NODE_ROLE=primary`，配置固定 `FYMS_CLUSTER_SECRET`（≥32 字符）。
-- 边缘节点：`FYMS_NODE_ROLE=edge`、`FYMS_PRIMARY_URL=http://主节点:8961`、相同的 `FYMS_NODE_ID` 之外需唯一、配置相同的 `FYMS_CLUSTER_SECRET`；edge 节点仍需能够访问同一 Redis/数据库或使用主节点代理的配置。
+- 主节点：`BBMS_NODE_ROLE=primary`，配置固定 `BBMS_CLUSTER_SECRET`（≥32 字符）。
+- 边缘节点：`BBMS_NODE_ROLE=edge`、`BBMS_PRIMARY_URL=http://主节点:8961`、相同的 `BBMS_NODE_ID` 之外需唯一、配置相同的 `BBMS_CLUSTER_SECRET`；edge 节点仍需能够访问同一 Redis/数据库或使用主节点代理的配置。
 - 节点信息与资产同步状态见管理端集群页或 `GET /System/Cluster`。
 
 ## 常见问题
 
 | 现象 | 排查 |
 | --- | --- |
-| 启动日志报 `Configure FYMS_SETUP_TOKEN...` | 设置 `FYMS_SETUP_TOKEN`（≥32 字符）后重启 |
-| 报 `path is outside FYMS_MEDIA_ROOTS` | 把实际容器内媒体路径加入 `FYMS_MEDIA_ROOTS` |
+| 启动日志报 `Configure BBMS_SETUP_TOKEN...` | 设置 `BBMS_SETUP_TOKEN`（≥32 字符）后重启 |
+| 报 `path is outside BBMS_MEDIA_ROOTS` | 把实际容器内媒体路径加入 `BBMS_MEDIA_ROOTS` |
 | 数据库连接失败 | 检查 `DATABASE_URL` 或 `DB_*`、PostgreSQL 是否就绪、密码与库名 |
 | 迁移失败 | 查看 `migrations` 表的 `error`，不要手工改迁移文件校验值 |
 | 图片/封面不显示 | `/app/data` 必须可写，检查 `IMAGE_CACHE_MAX_GB` 与磁盘空间 |
-| 播放 404/403 | 确认媒体目录挂载路径与 `FYMS_MEDIA_ROOTS` 一致，用户是否有该库访问权限；查 `media_access_events` |
+| 播放 404/403 | 确认媒体目录挂载路径与 `BBMS_MEDIA_ROOTS` 一致，用户是否有该库访问权限；查 `media_access_events` |

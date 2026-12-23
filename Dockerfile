@@ -11,7 +11,7 @@ LABEL org.opencontainers.image.title="bbms" \
 RUN apt-get update && apt-get install -y --no-install-recommends \
         ca-certificates ffmpeg libstdc++6 \
     && rm -rf /var/lib/apt/lists/* \
-    && useradd -m -u 1000 fyms
+    && useradd -m -u 1000 bbms
 
 WORKDIR /app
 
@@ -21,7 +21,7 @@ ADD ${BBMS_BINARY_URL} /tmp/bbms.gz
 RUN gzip -dc /tmp/bbms.gz > /app/bbms && rm -f /tmp/bbms.gz && chmod 0755 /app/bbms
 COPY runtime/migrations/ /app/migrations/
 RUN mkdir -p /app/data/logs /app/data/cache/images /app/data/update \
-    && chown -R fyms:fyms /app/data
+    && chown -R bbms:bbms /app/data
 
 RUN printf '#!/bin/sh\nmkdir -p /app/data/logs /app/data/cache/images /app/data/update 2>/dev/null\nexec /app/bbms "$@"\n' > /app/entrypoint.sh \
     && chmod +x /app/entrypoint.sh

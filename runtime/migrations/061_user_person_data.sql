@@ -1,5 +1,5 @@
 -- 061_user_person_data.sql
--- Emby treats Person as an item-like entity for favorite state, but FYMS stores
+-- Emby treats Person as an item-like entity for favorite state, but BBMS stores
 -- persons outside the items table. Keep person favorites separate so the
 -- existing user_item_data -> items foreign key stays intact.
 

@@ -26,9 +26,9 @@
     },
     {
       "path": "layers/app-bbms.tar.gz",
-      "digest": "sha256:7e448493e5ab92067e248dac7a69a0257f8e05093d951b23561fbd19606bc4e9",
-      "size": 45401785,
-      "diff_id": "sha256:441802b86eef6da27bc1e890b94ed611eed030df0dc40b4f79b3d527c6dfdcdf"
+      "digest": "sha256:105593de231bf236c529fa38e3ce29a0b99da87fb752d224970e0df80cd4cc1c",
+      "size": 45401797,
+      "diff_id": "sha256:dbb12c03df2b1fb039574358a16ec29f52834b3c212043187c2cb520b28fe89f"
     },
     {
       "path": "layers/05-layer5-migrations.tar.tar.gz",
@@ -50,9 +50,9 @@
     },
     {
       "path": "layers/08-rebrand.tar.gz",
-      "digest": "sha256:9e253289c6e6c3620b33914d0f4cbe5d749d7abf4a9b41ffec8d9272af9be4c7",
-      "size": 199,
-      "diff_id": "sha256:97b583f8ae30f7939f4c37c81fb2047b40eed401df9709bde95f2ac5b6619ba3"
+      "digest": "sha256:ae9a6d4c6fc48ab2d10633ce7278bd122862958f34cbe2fce8cfebefd38924aa",
+      "size": 200,
+      "diff_id": "sha256:76df57fe34bab4b58f6183d8353f2f04acb034fe9fed4ed3fddac544d3e7198c"
     }
   ]
 }

@@ -14,9 +14,9 @@ LANGUAGE sql
 IMMUTABLE
 PARALLEL SAFE
 AS $$
-    SELECT COALESCE(mediainfo->'FymsProbe'->>'Version', '') <> '1'
-        OR COALESCE(mediainfo->'FymsProbe'->>'FilePath', '') <> file_path
-        OR NULLIF(mediainfo->'FymsProbe'->>'InputSignature', '') IS NULL
+    SELECT COALESCE(mediainfo->'BbmsProbe'->>'Version', '') <> '1'
+        OR COALESCE(mediainfo->'BbmsProbe'->>'FilePath', '') <> file_path
+        OR NULLIF(mediainfo->'BbmsProbe'->>'InputSignature', '') IS NULL
         OR CASE WHEN jsonb_typeof(mediainfo->'MediaStreams') = 'array' THEN
             NOT EXISTS (
                 SELECT 1

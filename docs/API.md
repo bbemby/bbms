@@ -9,8 +9,8 @@ BBMS 的接口分为公开、用户会话与管理员三类。
 - **会话**：令牌对应一次登录会话，管理器会追踪设备与客户端信息并在有效使用时滑动续期；管理员会话空闲上限 90 天。登出使用 `POST /Sessions/Logout`。
 - **REST API Key**：在管理端“API Key”中创建。`access=admin` 的 Key 拥有完整管理员能力；`access=readonly` 的 Key 仅允许读取（GET/HEAD）以及极少数白名单写入（例如部分上报接口）。Key 可以放在同一个 `X-Emby-Token`/`Authorization: Bearer` 头，或查询参数 `api_key=`。
 - **MCP Key**：`is_mcp=true` 的 Key 专用于 `/mcp`，能力由 `scopes` 按工具限定（见下文 MCP 一节）。
-- **首次初始化**：空库状态下，启动管理员创建流程需要请求中携带与 `FYMS_SETUP_TOKEN` 环境变量一致的口令。初始化完成后该入口关闭。
-- **反向代理**：若前置代理，请将代理地址段加入 `FYMS_TRUSTED_PROXIES`，否则客户端 IP 识别与限流可能不准确。
+- **首次初始化**：空库状态下，启动管理员创建流程需要请求中携带与 `BBMS_SETUP_TOKEN` 环境变量一致的口令。初始化完成后该入口关闭。
+- **反向代理**：若前置代理，请将代理地址段加入 `BBMS_TRUSTED_PROXIES`，否则客户端 IP 识别与限流可能不准确。
 
 失败语义：缺少或无效令牌返回 `401`；已认证但缺少管理员权限返回 `403`；不存在的路径或对象返回 `404`。
 
@@ -675,7 +675,7 @@ BBMS 内置 Model Context Protocol 服务端，供 AI 助手查询媒体库状�
 | `library_overview` | `read:library` | 媒体库总览：每个库的条目数、影片/剧集/分集构成、物理文件数、占用空间与最后入库时间。回答「库里有多少东西」「哪个库最大」这类问题时用它，不要逐条目遍历。 |
 | `recent_additions` | `read:library` | 最近入库情况：按天 × 库 × 类型汇总的新增数量与体积，并附最近入库的条目清单。注意剧集库一次入库常是几十集，汇报时请同时给出条目数与体积，避免只报数量造成误读。 |
 | `search_items` | `read:library` | 按名称/类型/所属库检索条目，返回版本数与占用空间。用于在执行其他操作前定位具体条目。name 留空则按入库时间列出最近的条目。 |
-| `propose_dedup` | `propose:maintenance` | 把重复检测的结论写成一份待批准的清理提案。不会删除任何文件——提案生成后需管理员在 FYMS 后台「AI 提案」页面逐项确认才会执行。 默认只纳入 exact（确定重复）组；纳入 … |
+| `propose_dedup` | `propose:maintenance` | 把重复检测的结论写成一份待批准的清理提案。不会删除任何文件——提案生成后需管理员在 BBMS 后台「AI 提案」页面逐项确认才会执行。 默认只纳入 exact（确定重复）组；纳入 … |
 | `list_proposals` | `propose:maintenance` | 列出维护提案及其状态（pending/approved/executed/rejected/expired），用于回顾此前提过什么、是否已被处理。 |
 | `proposal_detail` | `propose:maintenance` | 查看某份提案的完整明细：每一组、每个文件的处置建议与判定依据。 |
 | `playback_top_users` | `read:stats` | 播放排行：时间窗内各用户的播放次数与总时长。回答「谁看得最多」时用它，并在结论里说明口径（按次数还是按时长）与时间范围。 |
