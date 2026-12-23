@@ -6,6 +6,7 @@
 | --- | --- |
 | GHCR 带版本 | `ghcr.io/bbemby/bbms:v1.10.0` |
 | GHCR 最新 | `ghcr.io/bbemby/bbms:latest` |
+| GHCR manifest digest | `sha256:f09dcca04bd138af69e097d9cb22ae0342ddb3cf5b4d8065c2d01c1cb1f698d7`（两个标签一致，config digest `sha256:9733f0e2c4813be644a823d721525a7974556abe44d913638e753a364879c0e8`） |
 | 离线归档标签 | `ghcr.io/bbemby/bbms:v1.10.0`、`ghcr.io/bbemby/bbms:latest`、`bbms:v1.10.0`、`bbms:latest` |
 
 平台 `linux/amd64`。镜像基于 Debian bookworm-slim，内置 ffmpeg/ffprobe、CA 证书、libstdc++6，运行用户 UID/GID `1000:1000`，工作目录 `/app`，入口 `/app/entrypoint.sh`，主程序 `/app/bbms`，暴露 8961。
@@ -28,7 +29,8 @@
 | 文件 | `dist/bbms-v1.10.0-amd64.tar.gz` |
 | 大小 | 244,834,938 字节 |
 | SHA-256 | `79094035d00016d9d6a5f9c6c857886edba1f48eee5403f6728f2467650aeb7f` |
-| OCI manifest digest | `sha256:6927e685e4daa276b89fa6655c2b6c7a6cfb6ced6b6de5cb3c50a9a920171745` |
+| OCI manifest digest（仓库内 `images/bbms/manifest.json`） | `sha256:6927e685e4daa276b89fa6655c2b6c7a6cfb6ced6b6de5cb3c50a9a920171745` |
+| GHCR 实际发布 manifest（Docker v2 schema，内容同上） | `sha256:f09dcca04bd138af69e097d9cb22ae0342ddb3cf5b4d8065c2d01c1cb1f698d7` |
 | OCI config digest | `sha256:9733f0e2c4813be644a823d721525a7974556abe44d913638e753a364879c0e8` |
 | `/app/bbms` SHA-256 | `f277e0a7ea3c63c74af51c9e047ad8e27777e17d699ada25eb6b86b0441ceff6` |
 
